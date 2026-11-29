@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T18:17+01:00",
+  "checked_at": "2026-11-29T19:17+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -42,7 +42,7 @@
     }
   },
   "deal": true,
-  "headline": "🚨 BONNE AFFAIRE : 7800X3D Tray à 277,15 € chez Cdiscount Marketplace",
+  "headline": "🚨 BONNE AFFAIRE : 7800X3D Tray à 274 € chez Fnac Marketplace",
   "best": {
     "7800x3d": {
       "box": {
@@ -60,10 +60,10 @@
         "name": "AMD Ryzen 7 7800X3D",
         "ref": "100-000000910",
         "version": "tray",
-        "price_eur": 277.15,
-        "shop": "Cdiscount Marketplace",
+        "price_eur": 274.0,
+        "shop": "Fnac Marketplace",
         "stock": "in_stock",
-        "url": "https://ledenicheur.fr/go-to-shop/36493/offer/AMD1728522909809-4351951313?client_id=1551"
+        "url": "https://ledenicheur.fr/go-to-shop/28695/offer/3-51280183?client_id=1551"
       }
     },
     "9800x3d": {
@@ -217,6 +217,21 @@
       "via": "Ledenicheur",
       "shipping": "included",
       "deal": false
+    },
+    {
+      "product": "7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "ref": "100-000000910",
+      "version": "tray",
+      "price_eur": 274.0,
+      "shop": "Fnac Marketplace",
+      "stock": "in_stock",
+      "marketplace": true,
+      "verified": false,
+      "url": "https://ledenicheur.fr/go-to-shop/28695/offer/3-51280183?client_id=1551",
+      "via": "Ledenicheur",
+      "shipping": "included",
+      "deal": true
     },
     {
       "product": "7800x3d",
@@ -751,21 +766,6 @@
       "marketplace": false,
       "verified": false,
       "url": "https://ledenicheur.fr/go-to-shop/18708/offer/B0DKFMSMYK?client_id=1551",
-      "via": "Ledenicheur",
-      "shipping": "included",
-      "deal": false
-    },
-    {
-      "product": "7800x3d",
-      "name": "AMD Ryzen 7 7800X3D",
-      "ref": "100-000000910",
-      "version": "tray",
-      "price_eur": 359.49,
-      "shop": "Hello Edge",
-      "stock": "in_stock",
-      "marketplace": false,
-      "verified": false,
-      "url": "https://ledenicheur.fr/go-to-shop/42811/offer/97180?client_id=1551",
       "via": "Ledenicheur",
       "shipping": "included",
       "deal": false
@@ -1416,6 +1416,21 @@
     {
       "product": "9800x3d",
       "name": "AMD Ryzen 7 9800X3D",
+      "ref": "100-000001084",
+      "version": "tray",
+      "price_eur": 494.99,
+      "shop": "Fnac Marketplace",
+      "stock": "in_stock",
+      "marketplace": true,
+      "verified": false,
+      "url": "https://ledenicheur.fr/go-to-shop/28695/offer/3-52389007?client_id=1551",
+      "via": "Ledenicheur",
+      "shipping": "included",
+      "deal": false
+    },
+    {
+      "product": "9800x3d",
+      "name": "AMD Ryzen 7 9800X3D",
       "ref": "100-100001084WOF",
       "version": "box",
       "price_eur": 499.95,
@@ -1498,7 +1513,7 @@
       "deal": false
     }
   ],
-  "trend": "7800X3D : 44 offres (10 Box, 34 Tray) · 9800X3D : 49 offres (9 Box, 40 Tray) · B850M : 7 offres. Boutiques : 1FODISCOUNT, AliExpress, Amazon.fr, Amazon.fr Marketplace, Cdiscount, Cdiscount Marketplace, Fnac Marketplace, Grosbill, Hello Edge, Kaufland Marketplace, Materiel.net, Pixmania, Rue du Commerce, Rue du Commerce Marketplace, TopAchat, eBay.",
+  "trend": "7800X3D : 44 offres (10 Box, 34 Tray) · 9800X3D : 50 offres (9 Box, 41 Tray) · B850M : 7 offres. Boutiques : 1FODISCOUNT, AliExpress, Amazon.fr, Amazon.fr Marketplace, Cdiscount, Cdiscount Marketplace, Fnac Marketplace, Grosbill, Hello Edge, Kaufland Marketplace, Materiel.net, Pixmania, Rue du Commerce, Rue du Commerce Marketplace, TopAchat, eBay.",
   "blocked_sources": [
     "ldlc.com / materiel.net",
     "topachat.com"
@@ -1537,15 +1552,11 @@
     },
     "7800x3d|cdiscount|tray": {
       "price": 275.0,
-      "seen": "2026-11-29T18:17+01:00"
-    },
-    "7800x3d|aliexpress|box": {
-      "price": 256.65,
-      "seen": "2026-11-28T19:13+01:00"
+      "seen": "2026-11-29T19:17+01:00"
     },
     "7800x3d|fnac|tray": {
       "price": 274.0,
-      "seen": "2026-11-29T06:13+01:00"
+      "seen": "2026-11-29T19:17+01:00"
     }
   },
   "drops": {
@@ -1554,14 +1565,14 @@
       "at": "2026-11-26T17:14+01:00"
     }
   },
-  "notification": "🚨 BONNE AFFAIRE : 7800X3D Tray à 277,15 € chez Cdiscount Marketplace\n\n| Produit | Prix | Boutique | Stock | Lien |\n|---|---|---|---|---|\n| 7800X3D Tray | 277,15 € (marketplace) (via Ledenicheur) | Cdiscount Marketplace | en stock | https://ledenicheur.fr/go-to-shop/36493/offer/AMD1728522909809-4351951313?client_id=1551 |\n| 7800X3D Tray | 280,49 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005009737339401.html |\n| 7800X3D Tray | 280,63 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012541014380.html |\n| 7800X3D Tray | 281,47 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012591264618.html |\n| 9800X3D Box | 359 € (via Ledenicheur) | Amazon.fr | en stock | https://ledenicheur.fr/go-to-shop/18708/offer/B0DKFMSMYK?client_id=1551 |\n| 9800X3D Tray | 390 € (marketplace) (via Ledenicheur) | Amazon.fr Marketplace | en stock | https://ledenicheur.fr/go-to-shop/26551/offer/B0DQ86KCP2?client_id=1551 |\n| 9800X3D Tray | 401,85 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005011718154556.html |\n| 9800X3D Tray | 401,99 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012711726614.html |\n| B850M | 144,14 € (via Ledenicheur) | TopAchat | en stock | https://ledenicheur.fr/go-to-shop/24264/offer/in20028865?client_id=1551 |\n| B850M | 154,99 € (via Ledenicheur) | Rue du Commerce | en stock | https://ledenicheur.fr/go-to-shop/24904/offer/AR202506200018?client_id=1551 |\n| B850M | 164,95 € (via Ledenicheur) | Materiel.net | en stock | https://ledenicheur.fr/go-to-shop/24167/offer/AR202506200018?client_id=1551 |\n| B850M | 171,89 € | Grosbill | sur commande | https://www.grosbill.com/msi-b850m-gaming-plus-wifi6e-156494 |\n\nRelevé : 7800X3D : 44 offres (10 Box, 34 Tray) · 9800X3D : 49 offres (9 Box, 40 Tray) · B850M : 7 offres. Boutiques : 1FODISCOUNT, AliExpress, Amazon.fr, Amazon.fr Marketplace, Cdiscount, Cdiscount Marketplace, Fnac Marketplace, Grosbill, Hello Edge, Kaufland Marketplace, Materiel.net, Pixmania, Rue du Commerce, Rue du Commerce Marketplace, TopAchat, eBay.\nSources bloquées : ldlc.com / materiel.net, topachat.com\nAppli : https://tom9603.github.io/veille-ram/",
+  "notification": "🚨 BONNE AFFAIRE : 7800X3D Tray à 274 € chez Fnac Marketplace\n\n| Produit | Prix | Boutique | Stock | Lien |\n|---|---|---|---|---|\n| 7800X3D Tray | 274 € (marketplace) (via Ledenicheur) | Fnac Marketplace | en stock | https://ledenicheur.fr/go-to-shop/28695/offer/3-51280183?client_id=1551 |\n| 7800X3D Tray | 277,15 € (marketplace) (via Ledenicheur) | Cdiscount Marketplace | en stock | https://ledenicheur.fr/go-to-shop/36493/offer/AMD1728522909809-4351951313?client_id=1551 |\n| 7800X3D Tray | 280,49 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005009737339401.html |\n| 7800X3D Tray | 280,63 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012541014380.html |\n| 9800X3D Box | 359 € (via Ledenicheur) | Amazon.fr | en stock | https://ledenicheur.fr/go-to-shop/18708/offer/B0DKFMSMYK?client_id=1551 |\n| 9800X3D Tray | 390 € (marketplace) (via Ledenicheur) | Amazon.fr Marketplace | en stock | https://ledenicheur.fr/go-to-shop/26551/offer/B0DQ86KCP2?client_id=1551 |\n| 9800X3D Tray | 401,85 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005011718154556.html |\n| 9800X3D Tray | 401,99 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012711726614.html |\n| B850M | 144,14 € (via Ledenicheur) | TopAchat | en stock | https://ledenicheur.fr/go-to-shop/24264/offer/in20028865?client_id=1551 |\n| B850M | 154,99 € (via Ledenicheur) | Rue du Commerce | en stock | https://ledenicheur.fr/go-to-shop/24904/offer/AR202506200018?client_id=1551 |\n| B850M | 164,95 € (via Ledenicheur) | Materiel.net | en stock | https://ledenicheur.fr/go-to-shop/24167/offer/AR202506200018?client_id=1551 |\n| B850M | 171,89 € | Grosbill | sur commande | https://www.grosbill.com/msi-b850m-gaming-plus-wifi6e-156494 |\n\nRelevé : 7800X3D : 44 offres (10 Box, 34 Tray) · 9800X3D : 50 offres (9 Box, 41 Tray) · B850M : 7 offres. Boutiques : 1FODISCOUNT, AliExpress, Amazon.fr, Amazon.fr Marketplace, Cdiscount, Cdiscount Marketplace, Fnac Marketplace, Grosbill, Hello Edge, Kaufland Marketplace, Materiel.net, Pixmania, Rue du Commerce, Rue du Commerce Marketplace, TopAchat, eBay.\nSources bloquées : ldlc.com / materiel.net, topachat.com\nAppli : https://tom9603.github.io/veille-ram/",
   "push": {
-    "title": "Toujours en cours : 7800X3D Tray à 277,15 €",
-    "message": "7800X3D Tray chez Cdiscount Marketplace (en stock), seuil 280 €.\n9800X3D Box : 359 € au mieux (seuil 350 €)\nB850M : 144,14 € au mieux (seuil 140 €)",
+    "title": "Toujours en cours : 7800X3D Tray à 274 €",
+    "message": "7800X3D Tray chez Fnac Marketplace (en stock), seuil 280 €.\n1 autre offre sous le seuil.\n9800X3D Box : 359 € au mieux (seuil 350 €)\nB850M : 144,14 € au mieux (seuil 140 €)",
     "priority": 2,
     "tags": [
       "moneybag"
     ],
-    "click": "https://ledenicheur.fr/go-to-shop/36493/offer/AMD1728522909809-4351951313?client_id=1551"
+    "click": "https://ledenicheur.fr/go-to-shop/28695/offer/3-51280183?client_id=1551"
   }
 }
