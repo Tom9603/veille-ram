@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T11:13+01:00",
+  "checked_at": "2026-12-01T12:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -172,7 +172,7 @@
       "name": "MSI B850M GAMING PLUS WIFI6E",
       "ref": "7E81-001R",
       "version": "std",
-      "price_eur": 193.95,
+      "price_eur": 194.16,
       "shop": "Kaufland Marketplace",
       "stock": "in_stock",
       "marketplace": true,
@@ -983,7 +983,7 @@
       "stock": "unknown",
       "marketplace": true,
       "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005012484866547.html",
+      "url": "https://fr.aliexpress.com/item/1005013422903314.html",
       "product": "9800x3d",
       "deal": false
     },
@@ -996,7 +996,7 @@
       "stock": "unknown",
       "marketplace": true,
       "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005013422903314.html",
+      "url": "https://fr.aliexpress.com/item/1005012484866547.html",
       "product": "9800x3d",
       "deal": false
     },
@@ -1492,7 +1492,7 @@
   "usual_eur": {
     "7800x3d": {
       "box": 256.86,
-      "tray": 261.42
+      "tray": 261.58
     },
     "9800x3d": {
       "box": 359.0,
@@ -1505,7 +1505,7 @@
   "drop_alert_eur": {
     "7800x3d": {
       "box": 244.02,
-      "tray": 248.35
+      "tray": 248.5
     },
     "9800x3d": {
       "box": 341.05,
@@ -1519,15 +1519,11 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-01T11:13+01:00"
+      "seen": "2026-12-01T12:13+01:00"
     },
     "7800x3d|cdiscount|tray": {
       "price": 275.0,
-      "seen": "2026-12-01T11:13+01:00"
-    },
-    "7800x3d|aliexpress|box": {
-      "price": 268.0,
-      "seen": "2026-11-30T12:13+01:00"
+      "seen": "2026-12-01T12:13+01:00"
     }
   },
   "drops": {},
