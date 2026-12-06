@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T08:14+01:00",
+  "checked_at": "2026-12-06T09:14+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -680,7 +680,7 @@
       "version": "tray",
       "price_eur": 352.35,
       "shop": "AliExpress",
-      "stock": "in_stock",
+      "stock": "unknown",
       "marketplace": true,
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013346591009.html",
@@ -977,7 +977,7 @@
       "stock": "unknown",
       "marketplace": true,
       "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005013422903314.html",
+      "url": "https://fr.aliexpress.com/item/1005012484866547.html",
       "product": "9800x3d",
       "deal": false
     },
@@ -990,7 +990,7 @@
       "stock": "unknown",
       "marketplace": true,
       "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005012484866547.html",
+      "url": "https://fr.aliexpress.com/item/1005013422903314.html",
       "product": "9800x3d",
       "deal": false
     },
@@ -1056,7 +1056,7 @@
       "version": "tray",
       "price_eur": 416.99,
       "shop": "AliExpress",
-      "stock": "in_stock",
+      "stock": "unknown",
       "marketplace": true,
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005012780650294.html",
@@ -1631,15 +1631,15 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-06T08:14+01:00"
+      "seen": "2026-12-06T09:14+01:00"
     },
     "7800x3d|cdiscount|tray": {
       "price": 275.0,
-      "seen": "2026-12-06T08:14+01:00"
+      "seen": "2026-12-06T09:14+01:00"
     },
     "7800x3d|fnac|tray": {
       "price": 273.8,
-      "seen": "2026-12-06T08:14+01:00"
+      "seen": "2026-12-06T09:14+01:00"
     },
     "9800x3d|aliexpress|tray": {
       "price": 334.06,
