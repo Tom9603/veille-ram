@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T13:13+01:00",
+  "checked_at": "2026-12-07T14:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -276,6 +276,19 @@
       "deal": true
     },
     {
+      "name": "AMD Ryzen 7 7800X3D",
+      "ref": "",
+      "version": "tray",
+      "price_eur": 280.22,
+      "shop": "AliExpress",
+      "stock": "in_stock",
+      "marketplace": true,
+      "verified": true,
+      "url": "https://fr.aliexpress.com/item/1005013738169218.html",
+      "product": "7800x3d",
+      "deal": false
+    },
+    {
       "product": "b850m",
       "name": "MSI B850M GAMING PLUS WIFI6E",
       "ref": "7E81-001R",
@@ -354,19 +367,6 @@
       "marketplace": true,
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013197290313.html",
-      "product": "7800x3d",
-      "deal": false
-    },
-    {
-      "name": "AMD Ryzen 7 7800X3D",
-      "ref": "",
-      "version": "tray",
-      "price_eur": 291.0,
-      "shop": "AliExpress",
-      "stock": "unknown",
-      "marketplace": true,
-      "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005012282552786.html",
       "product": "7800x3d",
       "deal": false
     },
@@ -1132,7 +1132,7 @@
       "version": "tray",
       "price_eur": 426.22,
       "shop": "AliExpress",
-      "stock": "in_stock",
+      "stock": "unknown",
       "marketplace": true,
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013771806956.html",
@@ -1145,7 +1145,7 @@
       "version": "tray",
       "price_eur": 427.92,
       "shop": "AliExpress",
-      "stock": "in_stock",
+      "stock": "unknown",
       "marketplace": true,
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013039091696.html",
@@ -1227,7 +1227,7 @@
       "version": "tray",
       "price_eur": 440.82,
       "shop": "AliExpress",
-      "stock": "in_stock",
+      "stock": "unknown",
       "marketplace": true,
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013751266537.html",
@@ -1576,7 +1576,7 @@
     },
     "9800x3d": {
       "box": 389.0,
-      "tray": 390.0
+      "tray": 389.68
     },
     "b850m": {
       "std": 154.99
@@ -1589,7 +1589,7 @@
     },
     "9800x3d": {
       "box": 369.55,
-      "tray": 370.5
+      "tray": 370.2
     },
     "b850m": {
       "std": 144.99
@@ -1599,7 +1599,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-07T13:13+01:00"
+      "seen": "2026-12-07T14:13+01:00"
     },
     "7800x3d|cdiscount|tray": {
       "price": 275.0,
