@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T14:13+01:00",
+  "checked_at": "2026-12-10T15:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -662,12 +662,12 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "100-100000910WOF",
       "version": "box",
-      "price_eur": 341.99,
-      "shop": "Fnac Marketplace",
+      "price_eur": 342.44,
+      "shop": "Cdiscount Marketplace",
       "stock": "in_stock",
       "marketplace": true,
       "verified": false,
-      "url": "https://ledenicheur.fr/go-to-shop/28695/offer/1-21880746?client_id=1551",
+      "url": "https://ledenicheur.fr/go-to-shop/36493/offer/100100000910WOF-4266796722?client_id=1551",
       "via": "Ledenicheur",
       "shipping": "included",
       "deal": false
@@ -677,12 +677,12 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "100-100000910WOF",
       "version": "box",
-      "price_eur": 342.44,
-      "shop": "Cdiscount Marketplace",
+      "price_eur": 347.21,
+      "shop": "Fnac Marketplace",
       "stock": "in_stock",
       "marketplace": true,
       "verified": false,
-      "url": "https://ledenicheur.fr/go-to-shop/36493/offer/100100000910WOF-4266796722?client_id=1551",
+      "url": "https://ledenicheur.fr/go-to-shop/28695/offer/1-21880746?client_id=1551",
       "via": "Ledenicheur",
       "shipping": "included",
       "deal": false
@@ -1392,7 +1392,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "100-100001084WOF",
       "version": "box",
-      "price_eur": 459.81,
+      "price_eur": 459.85,
       "shop": "Kaufland Marketplace",
       "stock": "in_stock",
       "marketplace": true,
@@ -1613,11 +1613,11 @@
   "usual_eur": {
     "7800x3d": {
       "box": 311.82,
-      "tray": 261.0
+      "tray": 242.49
     },
     "9800x3d": {
       "box": 389.0,
-      "tray": 353.36
+      "tray": 353.27
     },
     "b850m": {
       "std": 154.99
@@ -1626,11 +1626,11 @@
   "drop_alert_eur": {
     "7800x3d": {
       "box": 296.23,
-      "tray": 247.95
+      "tray": 230.37
     },
     "9800x3d": {
       "box": 369.55,
-      "tray": 335.69
+      "tray": 335.61
     },
     "b850m": {
       "std": 144.99
@@ -1640,7 +1640,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-10T14:13+01:00"
+      "seen": "2026-12-10T15:13+01:00"
     },
     "7800x3d|fnac|tray": {
       "price": 273.8,
