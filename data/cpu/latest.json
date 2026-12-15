@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T22:13+01:00",
+  "checked_at": "2026-12-15T23:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -187,7 +187,7 @@
       "name": "MSI B850M GAMING PLUS WIFI6E",
       "ref": "7E81-001R",
       "version": "std",
-      "price_eur": 198.13,
+      "price_eur": 198.09,
       "shop": "Fnac Marketplace",
       "stock": "in_stock",
       "marketplace": true,
@@ -741,6 +741,21 @@
       "url": "https://ledenicheur.fr/go-to-shop/25076/offer/349839?client_id=1551",
       "via": "Ledenicheur",
       "shipping": "unknown",
+      "deal": false
+    },
+    {
+      "product": "7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "ref": "100-100000910WOF",
+      "version": "box",
+      "price_eur": 348.98,
+      "shop": "Fnac Marketplace",
+      "stock": "in_stock",
+      "marketplace": true,
+      "verified": false,
+      "url": "https://ledenicheur.fr/go-to-shop/28695/offer/1-21880746?client_id=1551",
+      "via": "Ledenicheur",
+      "shipping": "included",
       "deal": false
     },
     {
@@ -1358,21 +1373,6 @@
       "deal": false
     },
     {
-      "product": "7800x3d",
-      "name": "AMD Ryzen 7 7800X3D",
-      "ref": "100-100000910WOF",
-      "version": "box",
-      "price_eur": 449.99,
-      "shop": "Rue du Commerce Marketplace",
-      "stock": "in_stock",
-      "marketplace": true,
-      "verified": false,
-      "url": "https://ledenicheur.fr/go-to-shop/36533/offer/AR202302060094?client_id=1551",
-      "via": "Ledenicheur",
-      "shipping": "included",
-      "deal": false
-    },
-    {
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "100-000001084",
       "version": "tray",
@@ -1433,7 +1433,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "100-100001084WOF",
       "version": "box",
-      "price_eur": 458.77,
+      "price_eur": 458.75,
       "shop": "Kaufland Marketplace",
       "stock": "in_stock",
       "marketplace": true,
@@ -1495,6 +1495,21 @@
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013346625281.html",
       "product": "9800x3d",
+      "deal": false
+    },
+    {
+      "product": "9800x3d",
+      "name": "AMD Ryzen 7 9800X3D",
+      "ref": "100-000001084",
+      "version": "tray",
+      "price_eur": 477.99,
+      "shop": "Rue du Commerce Marketplace",
+      "stock": "in_stock",
+      "marketplace": true,
+      "verified": false,
+      "url": "https://ledenicheur.fr/go-to-shop/36533/offer/MKR00022322444?client_id=1551",
+      "via": "Ledenicheur",
+      "shipping": "included",
       "deal": false
     },
     {
@@ -1578,21 +1593,6 @@
       "deal": false
     },
     {
-      "product": "9800x3d",
-      "name": "AMD Ryzen 7 9800X3D",
-      "ref": "100-000001084",
-      "version": "tray",
-      "price_eur": 508.98,
-      "shop": "Rue du Commerce Marketplace",
-      "stock": "in_stock",
-      "marketplace": true,
-      "verified": false,
-      "url": "https://ledenicheur.fr/go-to-shop/36533/offer/MKR00022322444?client_id=1551",
-      "via": "Ledenicheur",
-      "shipping": "included",
-      "deal": false
-    },
-    {
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "",
       "version": "tray",
@@ -1651,7 +1651,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-15T22:13+01:00"
+      "seen": "2026-12-15T23:13+01:00"
     },
     "7800x3d|fnac|tray": {
       "price": 273.8,
@@ -1659,7 +1659,7 @@
     },
     "7800x3d|cdiscount|tray": {
       "price": 279.99,
-      "seen": "2026-12-15T22:13+01:00"
+      "seen": "2026-12-15T23:13+01:00"
     }
   },
   "drops": {
