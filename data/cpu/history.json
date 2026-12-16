@@ -76018,5 +76018,82 @@
   },
   "deal": true,
   "offers_count": 111
+ },
+ {
+  "checked_at": "2026-12-16T06:17+01:00",
+  "best": {
+   "7800x3d": {
+    "box": {
+     "product": "7800x3d",
+     "name": "AMD Ryzen 7 7800X3D",
+     "ref": "100-100000910WOF",
+     "version": "box",
+     "price_eur": 289.99,
+     "shop": "Amazon.fr",
+     "stock": "in_stock",
+     "url": "https://ledenicheur.fr/go-to-shop/18708/offer/B0BTZB7F88?client_id=1551"
+    },
+    "tray": {
+     "product": "7800x3d",
+     "name": "AMD Ryzen 7 7800X3D",
+     "ref": "100-000000910",
+     "version": "tray",
+     "price_eur": 246.17,
+     "shop": "AliExpress",
+     "stock": "in_stock",
+     "url": "https://fr.aliexpress.com/item/1005012541014380.html"
+    }
+   },
+   "9800x3d": {
+    "box": {
+     "product": "9800x3d",
+     "name": "AMD Ryzen 7 9800X3D",
+     "ref": "100-100001084WOF",
+     "version": "box",
+     "price_eur": 369.99,
+     "shop": "Amazon.fr",
+     "stock": "in_stock",
+     "url": "https://ledenicheur.fr/go-to-shop/18708/offer/B0DKFMSMYK?client_id=1551"
+    },
+    "tray": {
+     "product": "9800x3d",
+     "name": "AMD Ryzen 7 9800X3D",
+     "ref": "",
+     "version": "tray",
+     "price_eur": 362.98,
+     "shop": "AliExpress",
+     "stock": "in_stock",
+     "url": "https://fr.aliexpress.com/item/1005012948576896.html"
+    }
+   },
+   "b850m": {
+    "std": {
+     "product": "b850m",
+     "name": "MSI B850M GAMING PLUS WIFI6E",
+     "ref": "7E81-001R",
+     "version": "std",
+     "price_eur": 164.95,
+     "shop": "Materiel.net",
+     "stock": "unknown",
+     "url": "https://ledenicheur.fr/go-to-shop/24167/offer/AR202506200018?client_id=1551"
+    }
+   }
+  },
+  "low": {
+   "7800x3d": {
+    "box": 289.99,
+    "tray": 246.17
+   },
+   "9800x3d": {
+    "box": 369.99,
+    "tray": 362.98
+   },
+   "b850m": {
+    "std": 181.89
+   }
+  },
+  "deal": true,
+  "offers_count": 108,
+  "partial": true
  }
 ]
