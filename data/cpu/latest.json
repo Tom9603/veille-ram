@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T11:13+01:00",
+  "checked_at": "2026-12-18T12:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -621,7 +621,7 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "100-100000910WOF",
       "version": "box",
-      "price_eur": 328.74,
+      "price_eur": 328.88,
       "shop": "eBay",
       "stock": "in_stock",
       "marketplace": true,
@@ -739,7 +739,7 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "100-100000910WOF",
       "version": "box",
-      "price_eur": 349.1,
+      "price_eur": 346.88,
       "shop": "Fnac Marketplace",
       "stock": "in_stock",
       "marketplace": true,
@@ -1304,7 +1304,7 @@
       "version": "box",
       "price_eur": 441.98,
       "shop": "Grosbill",
-      "stock": "on_order",
+      "stock": "in_stock",
       "marketplace": false,
       "verified": true,
       "url": "https://www.grosbill.com/amd-ryzen-7-9800x3d-wof-148505",
@@ -1437,7 +1437,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "100-100001084WOF",
       "version": "box",
-      "price_eur": 460.01,
+      "price_eur": 460.08,
       "shop": "Kaufland Marketplace",
       "stock": "in_stock",
       "marketplace": true,
@@ -1685,7 +1685,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-18T11:13+01:00"
+      "seen": "2026-12-18T12:13+01:00"
     },
     "7800x3d|cdiscount|tray": {
       "price": 279.99,
@@ -1693,7 +1693,7 @@
     },
     "7800x3d|fnac|tray": {
       "price": 272.9,
-      "seen": "2026-12-18T11:13+01:00"
+      "seen": "2026-12-18T12:13+01:00"
     }
   },
   "drops": {
