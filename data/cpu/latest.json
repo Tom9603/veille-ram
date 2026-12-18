@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T14:13+01:00",
+  "checked_at": "2026-12-18T15:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -467,7 +467,7 @@
       "stock": "unknown",
       "marketplace": true,
       "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005013157703098.html",
+      "url": "https://fr.aliexpress.com/item/1005013099731797.html",
       "product": "7800x3d",
       "deal": false
     },
@@ -480,7 +480,7 @@
       "stock": "unknown",
       "marketplace": true,
       "verified": true,
-      "url": "https://fr.aliexpress.com/item/1005013099731797.html",
+      "url": "https://fr.aliexpress.com/item/1005013157703098.html",
       "product": "7800x3d",
       "deal": false
     },
@@ -534,6 +534,21 @@
       "verified": true,
       "url": "https://fr.aliexpress.com/item/1005013351055842.html",
       "product": "7800x3d",
+      "deal": false
+    },
+    {
+      "product": "7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "ref": "100-100000910WOF",
+      "version": "box",
+      "price_eur": 308.42,
+      "shop": "Cdiscount Marketplace",
+      "stock": "in_stock",
+      "marketplace": true,
+      "verified": false,
+      "url": "https://ledenicheur.fr/go-to-shop/36493/offer/AADXE43517-4391004834?client_id=1551",
+      "via": "Ledenicheur",
+      "shipping": "included",
       "deal": false
     },
     {
@@ -642,21 +657,6 @@
       "marketplace": false,
       "verified": false,
       "url": "https://ledenicheur.fr/go-to-shop/24810/offer/ADS188799?client_id=1551",
-      "via": "Ledenicheur",
-      "shipping": "included",
-      "deal": false
-    },
-    {
-      "product": "7800x3d",
-      "name": "AMD Ryzen 7 7800X3D",
-      "ref": "100-100000910WOF",
-      "version": "box",
-      "price_eur": 332.48,
-      "shop": "Cdiscount Marketplace",
-      "stock": "in_stock",
-      "marketplace": true,
-      "verified": false,
-      "url": "https://ledenicheur.fr/go-to-shop/36493/offer/100100000910WOF-4408963810?client_id=1551",
       "via": "Ledenicheur",
       "shipping": "included",
       "deal": false
@@ -1685,7 +1685,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-18T14:13+01:00"
+      "seen": "2026-12-18T15:13+01:00"
     },
     "7800x3d|cdiscount|tray": {
       "price": 279.99,
@@ -1693,7 +1693,7 @@
     },
     "7800x3d|fnac|tray": {
       "price": 272.9,
-      "seen": "2026-12-18T14:13+01:00"
+      "seen": "2026-12-18T15:13+01:00"
     }
   },
   "drops": {
