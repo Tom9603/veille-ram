@@ -80830,5 +80830,82 @@
   "deal": true,
   "offers_count": 66,
   "partial": true
+ },
+ {
+  "checked_at": "2026-12-19T15:17+01:00",
+  "best": {
+   "7800x3d": {
+    "box": {
+     "product": "7800x3d",
+     "name": "AMD Ryzen 7 7800X3D",
+     "ref": "100-100000910WOF",
+     "version": "box",
+     "price_eur": 366.98,
+     "shop": "Grosbill",
+     "stock": "in_stock",
+     "url": "https://www.grosbill.com/amd-ryzen-7-7800x3d-wof-131116"
+    },
+    "tray": {
+     "product": "7800x3d",
+     "name": "AMD Ryzen 7 7800X3D",
+     "ref": "100-000000910",
+     "version": "tray",
+     "price_eur": 259.85,
+     "shop": "AliExpress",
+     "stock": "in_stock",
+     "url": "https://fr.aliexpress.com/item/1005012541014380.html"
+    }
+   },
+   "9800x3d": {
+    "box": {
+     "product": "9800x3d",
+     "name": "AMD Ryzen 7 9800X3D",
+     "ref": "100-100001084WOF",
+     "version": "box",
+     "price_eur": 441.98,
+     "shop": "Grosbill",
+     "stock": "in_stock",
+     "url": "https://www.grosbill.com/amd-ryzen-7-9800x3d-wof-148505"
+    },
+    "tray": {
+     "product": "9800x3d",
+     "name": "AMD Ryzen 7 9800X3D",
+     "ref": "",
+     "version": "tray",
+     "price_eur": 381.94,
+     "shop": "AliExpress",
+     "stock": "in_stock",
+     "url": "https://fr.aliexpress.com/item/1005012948576896.html"
+    }
+   },
+   "b850m": {
+    "std": {
+     "product": "b850m",
+     "name": "MSI B850M GAMING PLUS WIFI6E",
+     "ref": "7E81-001R",
+     "version": "std",
+     "price_eur": 181.89,
+     "shop": "Grosbill",
+     "stock": "on_order",
+     "url": "https://www.grosbill.com/msi-b850m-gaming-plus-wifi6e-156494"
+    }
+   }
+  },
+  "low": {
+   "7800x3d": {
+    "box": 366.98,
+    "tray": 259.85
+   },
+   "9800x3d": {
+    "box": 441.98,
+    "tray": 381.94
+   },
+   "b850m": {
+    "std": 181.89
+   }
+  },
+  "deal": true,
+  "offers_count": 66,
+  "partial": true
  }
 ]
