@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T18:13+01:00",
+  "checked_at": "2026-12-19T19:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -42,7 +42,7 @@
     }
   },
   "deal": true,
-  "headline": "🚨 BONNE AFFAIRE : 7800X3D Tray à 259,85 € chez AliExpress",
+  "headline": "🚨 BONNE AFFAIRE : 7800X3D Tray à 259,52 € chez AliExpress",
   "best": {
     "7800x3d": {
       "box": {
@@ -60,7 +60,7 @@
         "name": "AMD Ryzen 7 7800X3D",
         "ref": "100-000000910",
         "version": "tray",
-        "price_eur": 259.85,
+        "price_eur": 259.52,
         "shop": "AliExpress",
         "stock": "in_stock",
         "url": "https://fr.aliexpress.com/item/1005012541014380.html"
@@ -82,7 +82,7 @@
         "name": "AMD Ryzen 7 9800X3D",
         "ref": "",
         "version": "tray",
-        "price_eur": 381.94,
+        "price_eur": 381.48,
         "shop": "AliExpress",
         "stock": "in_stock",
         "url": "https://fr.aliexpress.com/item/1005012948576896.html"
@@ -171,7 +171,7 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "100-000000910",
       "version": "tray",
-      "price_eur": 259.85,
+      "price_eur": 259.52,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -184,7 +184,7 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 264.19,
+      "price_eur": 263.85,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -197,7 +197,7 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 270.19,
+      "price_eur": 269.83,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -548,7 +548,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 381.94,
+      "price_eur": 381.48,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -561,7 +561,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 381.96,
+      "price_eur": 381.5,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -587,7 +587,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 388.46,
+      "price_eur": 387.97,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -600,7 +600,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 389.7,
+      "price_eur": 389.23,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -639,7 +639,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 396.85,
+      "price_eur": 396.35,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -665,7 +665,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 400.01,
+      "price_eur": 399.48,
       "shop": "AliExpress",
       "stock": "in_stock",
       "marketplace": true,
@@ -1203,7 +1203,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-19T18:13+01:00"
+      "seen": "2026-12-19T19:13+01:00"
     }
   },
   "drops": {
@@ -1212,10 +1212,10 @@
       "at": "2026-12-15T13:13+01:00"
     }
   },
-  "notification": "🚨 BONNE AFFAIRE : 7800X3D Tray à 259,85 € chez AliExpress\n\n| Produit | Prix | Boutique | Stock | Lien |\n|---|---|---|---|---|\n| 7800X3D Tray | 259,85 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012541014380.html |\n| 7800X3D Tray | 264,19 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005011718202289.html |\n| 7800X3D Tray | 270,19 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005009737339401.html |\n| 7800X3D Tray | 279,46 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005013025397520.html |\n| 9800X3D Tray | 381,94 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012948576896.html |\n| 9800X3D Tray | 381,96 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012417361580.html |\n| 9800X3D Tray | 386,93 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012736897168.html |\n| 9800X3D Tray | 388,46 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005008664922125.html |\n| B850M | 154,99 € | TopAchat | sur commande | https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_cm_am5_puis_ref_est_in20028865.html |\n| B850M | 164,95 € | LDLC | sur commande | https://www.ldlc.com/fiche/PB00696453.html |\n| B850M | 164,95 € | Materiel.net | sur commande | https://www.materiel.net/produit/202506200018.html |\n| B850M | 181,89 € | Grosbill | sur commande | https://www.grosbill.com/msi-b850m-gaming-plus-wifi6e-156494 |\n\nRelevé : 7800X3D : 36 offres (4 Box, 32 Tray) · 9800X3D : 41 offres (4 Box, 37 Tray) · B850M : 4 offres. Boutiques : AliExpress, Grosbill, LDLC, Materiel.net, TopAchat.\nSources bloquées : ledenicheur.fr\nAppli : https://tom9603.github.io/veille-ram/",
+  "notification": "🚨 BONNE AFFAIRE : 7800X3D Tray à 259,52 € chez AliExpress\n\n| Produit | Prix | Boutique | Stock | Lien |\n|---|---|---|---|---|\n| 7800X3D Tray | 259,52 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012541014380.html |\n| 7800X3D Tray | 263,85 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005011718202289.html |\n| 7800X3D Tray | 269,83 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005009737339401.html |\n| 7800X3D Tray | 279,46 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005013025397520.html |\n| 9800X3D Tray | 381,48 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012948576896.html |\n| 9800X3D Tray | 381,50 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012417361580.html |\n| 9800X3D Tray | 386,93 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005012736897168.html |\n| 9800X3D Tray | 387,97 € (marketplace) | AliExpress | en stock | https://fr.aliexpress.com/item/1005008664922125.html |\n| B850M | 154,99 € | TopAchat | sur commande | https://www.topachat.com/pages/detail2_cat_est_micro_puis_rubrique_est_w_cm_am5_puis_ref_est_in20028865.html |\n| B850M | 164,95 € | LDLC | sur commande | https://www.ldlc.com/fiche/PB00696453.html |\n| B850M | 164,95 € | Materiel.net | sur commande | https://www.materiel.net/produit/202506200018.html |\n| B850M | 181,89 € | Grosbill | sur commande | https://www.grosbill.com/msi-b850m-gaming-plus-wifi6e-156494 |\n\nRelevé : 7800X3D : 36 offres (4 Box, 32 Tray) · 9800X3D : 41 offres (4 Box, 37 Tray) · B850M : 4 offres. Boutiques : AliExpress, Grosbill, LDLC, Materiel.net, TopAchat.\nSources bloquées : ledenicheur.fr\nAppli : https://tom9603.github.io/veille-ram/",
   "push": {
-    "title": "Toujours en cours : 7800X3D Tray à 259,85 €",
-    "message": "7800X3D Tray chez AliExpress (en stock), seuil 280 €.\n3 autres offres sous le seuil.\n9800X3D Tray : 381,94 € au mieux (seuil 350 €)\nB850M : 154,99 € au mieux (seuil 140 €)",
+    "title": "Toujours en cours : 7800X3D Tray à 259,52 €",
+    "message": "7800X3D Tray chez AliExpress (en stock), seuil 280 €.\n3 autres offres sous le seuil.\n9800X3D Tray : 381,48 € au mieux (seuil 350 €)\nB850M : 154,99 € au mieux (seuil 140 €)",
     "priority": 2,
     "tags": [
       "moneybag"
