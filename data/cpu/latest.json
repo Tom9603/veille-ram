@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T08:13+01:00",
+  "checked_at": "2026-12-31T09:13+01:00",
   "products": {
     "7800x3d": {
       "name": "AMD Ryzen 7 7800X3D",
@@ -470,7 +470,7 @@
       "name": "AMD Ryzen 7 7800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 314.35,
+      "price_eur": 313.13,
       "shop": "AliExpress",
       "stock": "unknown",
       "marketplace": true,
@@ -584,6 +584,19 @@
       "deal": false
     },
     {
+      "name": "AMD Ryzen 7 7800X3D",
+      "ref": "100-000000910",
+      "version": "tray",
+      "price_eur": 381.98,
+      "shop": "Grosbill",
+      "stock": "in_stock",
+      "marketplace": false,
+      "verified": true,
+      "url": "https://www.grosbill.com/amd-ryzen-7-7800x3d-tray-147034",
+      "product": "7800x3d",
+      "deal": false
+    },
+    {
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
@@ -619,19 +632,6 @@
       "marketplace": false,
       "verified": true,
       "url": "https://www.materiel.net/produit/202408130101.html",
-      "product": "7800x3d",
-      "deal": false
-    },
-    {
-      "name": "AMD Ryzen 7 7800X3D",
-      "ref": "100-000000910",
-      "version": "tray",
-      "price_eur": 391.98,
-      "shop": "Grosbill",
-      "stock": "in_stock",
-      "marketplace": false,
-      "verified": true,
-      "url": "https://www.grosbill.com/amd-ryzen-7-7800x3d-tray-147034",
       "product": "7800x3d",
       "deal": false
     },
@@ -1042,7 +1042,7 @@
       "name": "AMD Ryzen 7 9800X3D",
       "ref": "",
       "version": "tray",
-      "price_eur": 452.73,
+      "price_eur": 450.97,
       "shop": "AliExpress",
       "stock": "unknown",
       "marketplace": true,
@@ -1294,7 +1294,7 @@
   "notified": {
     "7800x3d|aliexpress|tray": {
       "price": 233.29,
-      "seen": "2026-12-31T08:13+01:00"
+      "seen": "2026-12-31T09:13+01:00"
     }
   },
   "drops": {
